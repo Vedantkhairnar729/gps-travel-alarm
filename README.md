@@ -30,8 +30,6 @@ GPS Travel Alarm Project Plan
 9. [Feasibility Analysis](#9-feasibility-analysis)
 10. [Initial Risk Register](#10-initial-risk-register)
 11. [Phase 1 Deliverables and Acceptance Criteria](#11-phase-1-deliverables-and-acceptance-criteria)
-12. [Kickoff Decisions](#12-kickoff-decisions)
-13. [Next Milestone](#13-next-milestone)
  
 ---
  
