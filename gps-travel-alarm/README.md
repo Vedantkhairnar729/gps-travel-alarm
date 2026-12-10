@@ -56,9 +56,32 @@ mvn spring-boot:run
 ```bash
 cd web
 npm install
+npm test
 npm run dev
 ```
 - Web URL: `http://localhost:5173`
+
+### 4. Run the React Native (Expo) Mobile App
+```bash
+cd mobile
+npm install
+npm test
+npx expo start
+```
+
+### 5. Run Full Stack via Docker Compose
+```bash
+docker compose up --build
+```
+- Web SPA (Nginx): `http://localhost:3000`
+- Backend API: `http://localhost:8080/api/v1`
+
+---
+
+## Automated Verification Suites
+- **Backend:** `mvn -f backend/pom.xml test` (Unit, MockMvc integration, security/transit simulation, and Testcontainers PostGIS suite)
+- **Web:** `npm --prefix web test && npm --prefix web run build`
+- **Mobile Engines:** `npm --prefix mobile test` (Haversine distance, adaptive GPS tiers, consecutive-hit proximity engine, offline SQLite sync backoff, and GPX transit simulation)
 
 ---
 

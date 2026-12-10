@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "GPS Travel Alarm",
+    "slug": "gps-travel-alarm-mobile",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.gpsalarm.mobile",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "GPS Travel Alarm needs your location to track distance to your destination.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "GPS Travel Alarm needs background location access to wake you when approaching your destination even when the screen is locked.",
+        "UIBackgroundModes": [
+          "location",
+          "audio"
+        ]
+      }
+    },
+    "android": {
+      "package": "com.gpsalarm.mobile",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_LOCATION",
+        "WAKE_LOCK",
+        "POST_NOTIFICATIONS",
+        "VIBRATE"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow GPS Travel Alarm to monitor your location in the background so you never miss your stop.",
+          "isIosBackgroundLocationEnabled": true,
+          "isAndroidBackgroundLocationEnabled": true,
+          "isAndroidForegroundServiceEnabled": true
+        }
+      ]
+    ]
+  }
+}
