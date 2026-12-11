@@ -72,6 +72,7 @@ npx expo start
 ### 5. Run Full Stack via Docker Compose
 ```bash
 docker compose up --build
+docker-compose up -d
 ```
 - Web SPA (Nginx): `http://localhost:3000`
 - Backend API: `http://localhost:8080/api/v1`
@@ -93,3 +94,7 @@ docker compose up --build
 - [ER Diagram & Schema](docs/ER-Diagram.md)
 - [REST API Documentation](docs/API-Documentation.md)
 - [Sprint Backlog](docs/Sprint-Backlog.md)
+
+
+
+
